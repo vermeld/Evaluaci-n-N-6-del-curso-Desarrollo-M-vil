@@ -1,0 +1,34 @@
+﻿<LoginScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Label:
+            text: 'Login screen (temporal)'
+
+<RegisterScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Label:
+            text: 'Register screen (temporal)'
+
+<MenuScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Button:
+            text: 'Mesero'
+            on_press: root.manager.current = 'mesero'
+        Button:
+            text: 'Chef'
+            on_press: root.manager.current = 'chef'
+
+<MeseroScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Label:
+            text: 'Mesero'
+
+<ChefScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+        Label:
+            text: 'Chef'
+

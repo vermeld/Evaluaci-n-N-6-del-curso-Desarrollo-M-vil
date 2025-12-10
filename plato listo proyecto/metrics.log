@@ -1,0 +1,153 @@
+{"timestamp": "2025-11-25T08:02:24.323056Z", "eventos": "Métrica 1: Botón Mesero", "timestamp_local": "2025-11-25T05:02:24.323056-03:00"}
+{"timestamp": "2025-11-25T08:02:39.084705Z", "eventos": "Métrica 1: Botón Mesero", "timestamp_local": "2025-11-25T05:02:39.084705-03:00"}
+{"timestamp": "2025-11-25T08:02:42.938046Z", "eventos": "Métrica 1: Botón Chef", "timestamp_local": "2025-11-25T05:02:42.938046-03:00"}
+{"timestamp": "2025-11-25T08:03:18.740077Z", "eventos": "Métrica 1: Botón Mesero", "timestamp_local": "2025-11-25T05:03:18.740077-03:00"}
+{"timestamp": "2025-11-25T08:03:24.050849Z", "eventos": "Métrica 1: Enviar Pedido", "detalles": {"mesa": "gfdfgdf", "pedido": "dfgdfg"}, "timestamp_local": "2025-11-25T05:03:24.050849-03:00"}
+{"timestamp": "2025-11-25T08:03:29.116211Z", "eventos": "Métrica 1: Botón Chef", "timestamp_local": "2025-11-25T05:03:29.116211-03:00"}
+{"timestamp": "2025-11-25T08:06:15.202662Z", "eventos": "Métrica 1: Inicio App", "detalles": {"ts": "2025-11-25T08:06:15.202662Z"}, "timestamp_local": "2025-11-25T05:06:15.202662-03:00"}
+{"timestamp": "2025-11-25T08:06:23.287633Z", "eventos": "Métrica 1: Botón Mesero", "timestamp_local": "2025-11-25T05:06:23.287633-03:00"}
+{"timestamp": "2025-11-25T08:06:25.725729Z", "eventos": "Métrica 1: Botón Chef", "timestamp_local": "2025-11-25T05:06:25.725729-03:00"}
+{"timestamp": "2025-11-25T08:06:29.080525Z", "eventos": "Métrica 1: Duración Sesión", "detalles": {"start_ts": "2025-11-25T08:06:15.202662Z", "end_ts": "2025-11-25T08:06:29.080525Z", "duration_seconds": 13.877863}, "timestamp_local": "2025-11-25T05:06:29.080525-03:00"}
+{"timestamp": "2025-11-25T08:06:49.171025Z", "eventos": "Métrica 1: Inicio App", "detalles": {"ts": "2025-11-25T08:06:49.171025Z"}, "timestamp_local": "2025-11-25T05:06:49.171025-03:00"}
+{"timestamp": "2025-11-25T08:06:54.857092Z", "eventos": "Métrica 1: Duración Sesión", "detalles": {"start_ts": "2025-11-25T08:06:49.171025Z", "end_ts": "2025-11-25T08:06:54.857092Z", "duration_seconds": 5.686067}, "timestamp_local": "2025-11-25T05:06:54.857092-03:00"}
+{"timestamp": "2025-11-25T08:13:00.235143+00:00", "timestamp_local": "2025-11-25T05:13:00.235143-03:00", "eventos": "Métrica 1: Inicio App", "detalles": {"ts": "2025-11-25T08:13:00.235143+00:00"}}
+{"timestamp": "2025-11-25T08:13:03.441048+00:00", "timestamp_local": "2025-11-25T05:13:03.441048-03:00", "eventos": "Métrica 1: Botón Chef"}
+{"timestamp": "2025-11-25T08:13:10.377234+00:00", "timestamp_local": "2025-11-25T05:13:10.377234-03:00", "eventos": "Métrica 1: Botón Mesero"}
+{"timestamp": "2025-11-25T08:14:05.690061+00:00", "timestamp_local": "2025-11-25T05:14:05.690061-03:00", "eventos": "Métrica 1: Duración Sesión", "detalles": {"start_ts": "2025-11-25T08:13:00.235143+00:00", "end_ts": "2025-11-25T08:14:05.690061+00:00", "duration_seconds": 65.454918}}
+{"timestamp": "2025-11-25T08:15:58.120052Z", "timestamp_local": "2025-11-25T08:15:58.120052Z", "eventos": "Métrica 1: Inicio App", "detalles": {"ts_utc": "2025-11-25T08:15:58.115051+00:00", "ts_local": null}}
+{"timestamp": "2025-11-25T08:16:05.022098Z", "timestamp_local": "2025-11-25T08:16:05.022098Z", "eventos": "Métrica 1: Duración Sesión", "detalles": {"start_ts_utc": "2025-11-25T08:15:58.115051+00:00", "end_ts_utc": "2025-11-25T08:16:05.020095+00:00", "start_ts_local": null, "end_ts_local": null, "duration_seconds": 6.905044}}
+{"timestamp": "2025-11-25T08:20:14.703541Z", "timestamp_local": "2025-11-25T08:20:14.703541Z", "eventos": "Métrica 1: Inicio App", "detalles": {"ts_utc": "2025-11-25T08:20:14.697540+00:00", "ts_local": null}}
+{"timestamp": "2025-11-25T08:20:55.928169Z", "timestamp_local": "2025-11-25T08:20:55.928169Z", "eventos": "Métrica 1: Botón Mesero"}
+{"timestamp": "2025-11-25T08:20:56.990268Z", "timestamp_local": "2025-11-25T08:20:56.990268Z", "eventos": "Métrica 1: Duración Sesión", "detalles": {"start_ts_utc": "2025-11-25T08:20:14.697540+00:00", "end_ts_utc": "2025-11-25T08:20:56.989268+00:00", "start_ts_local": null, "end_ts_local": null, "duration_seconds": 42.291728}}
+{"timestamp": "2025-11-25T08:22:05.575707Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-11-25T08:22:05.575707Z"}}
+{"timestamp": "2025-11-25T08:22:08.927192Z", "event": "Métrica 1: Botón Mesero"}
+{"timestamp": "2025-11-25T08:22:10.638855Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-11-25T08:22:05.575707Z", "end_ts": "2025-11-25T08:22:10.638855Z", "duration_seconds": 5.063148}}
+{"timestamp": "2025-12-04T00:58:17.111859Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-04T00:58:17.111859Z"}}
+{"timestamp": "2025-12-04T00:58:28.446740Z", "event": "Métrica 1: Botón Mesero"}
+{"timestamp": "2025-12-04T00:58:32.780522Z", "event": "Métrica 1: Botón Chef"}
+{"timestamp": "2025-12-04T00:58:34.468630Z", "event": "Métrica 1: Botón Chef"}
+{"timestamp": "2025-12-04T00:58:39.302595Z", "event": "Métrica 1: Botón Mesero"}
+{"timestamp": "2025-12-04T00:58:41.844731Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "assa", "pedido": "asas"}}
+{"timestamp": "2025-12-04T00:59:06.971577Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "12", "pedido": "sexito a domicilio"}}
+{"timestamp": "2025-12-04T01:01:01.895662Z", "event": "Métrica 1: Duración Sesión",implementación de métricas "details": {"start_ts": "2025-12-04T00:58:17.111859Z", "end_ts": "2025-12-04T01:01:01.895662Z", "duration_seconds": 164.783803}}
+{"timestamp": "2025-12-06T00:01:45.382704Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T00:01:45.382704Z"}}
+{"timestamp": "2025-12-06T00:03:18.794680Z", "event": "Métrica 1: Botón Mesero"}
+{"timestamp": "2025-12-06T00:04:19.718899Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "7", "pedido": "hamburgesa sin pepinillos "}}
+{"timestamp": "2025-12-06T00:04:43.155474Z", "event": "Métrica 1: Botón Chef"}
+{"timestamp": "2025-12-06T00:05:52.668736Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T00:01:45.382704Z", "end_ts": "2025-12-06T00:05:52.668736Z", "duration_seconds": 247.2860312461853}}
+{"timestamp": "2025-12-06T00:07:21.553615Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T00:07:21.553615Z"}}
+{"timestamp": "2025-12-06T00:07:30.507143Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T00:07:21.553615Z", "end_ts": "2025-12-06T00:07:30.507143Z", "duration_seconds": 8.95352840423584}}
+{"timestamp": "2025-12-06T02:13:43.947549Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:13:43.947549Z"}}
+{"timestamp": "2025-12-06T02:14:33.060135Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:13:43.947549Z", "end_ts": "2025-12-06T02:14:33.060135Z", "duration_seconds": 49.11258554458618}}
+{"timestamp": "2025-12-06T02:14:38.609322Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:14:38.609322Z"}}
+{"timestamp": "2025-12-06T02:14:55.012526Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:14:38.609322Z", "end_ts": "2025-12-06T02:14:55.012526Z", "duration_seconds": 16.40320348739624}}
+{"timestamp": "2025-12-06T02:15:14.782292Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:15:14.782292Z"}}
+{"timestamp": "2025-12-06T02:15:30.899936Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:15:14.782292Z", "end_ts": "2025-12-06T02:15:30.899936Z", "duration_seconds": 16.1176438331604}}
+{"timestamp": "2025-12-06T02:16:30.817227Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:16:30.817227Z"}}
+{"timestamp": "2025-12-06T02:16:33.130998Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:16:30.817227Z", "end_ts": "2025-12-06T02:16:33.130998Z", "duration_seconds": 2.3137712478637695}}
+{"timestamp": "2025-12-06T02:16:37.595601Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:16:37.595601Z"}}
+{"timestamp": "2025-12-06T02:16:38.535330Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:16:37.595601Z", "end_ts": "2025-12-06T02:16:38.535330Z", "duration_seconds": 0.9397289752960205}}
+{"timestamp": "2025-12-06T02:16:49.555582Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:16:49.555582Z"}}
+{"timestamp": "2025-12-06T02:17:12.702972Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:16:49.555582Z", "end_ts": "2025-12-06T02:17:12.702972Z", "duration_seconds": 23.14738941192627}}
+{"timestamp": "2025-12-06T02:24:01.041361Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:24:01.041361Z"}}
+{"timestamp": "2025-12-06T02:25:43.410947Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:25:43.660565Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:25:43.876611Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:25:44.050108Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:25:44.186746Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:25:47.952221Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:24:01.041361Z", "end_ts": "2025-12-06T02:25:47.952221Z", "duration_seconds": 106.91086030006409}}
+{"timestamp": "2025-12-06T02:28:33.005358Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:28:33.005358Z"}}
+{"timestamp": "2025-12-06T02:28:40.377432Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:28:33.005358Z", "end_ts": "2025-12-06T02:28:40.377432Z", "duration_seconds": 7.372074127197266}}
+{"timestamp": "2025-12-06T02:29:12.872264Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:29:12.872264Z"}}
+{"timestamp": "2025-12-06T02:29:16.481556Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:29:12.872264Z", "end_ts": "2025-12-06T02:29:16.481556Z", "duration_seconds": 3.6092920303344727}}
+{"timestamp": "2025-12-06T02:30:58.960309Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:30:58.960309Z"}}
+{"timestamp": "2025-12-06T02:32:44.202254Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:33:16.944969Z", "event": "Métrica 1: Registro", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:33:25.695870Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:34:31.745963Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "fxsfx", "pedido": "fdfsd"}}
+{"timestamp": "2025-12-06T02:34:43.596147Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:30:58.960309Z", "end_ts": "2025-12-06T02:34:43.596147Z", "duration_seconds": 224.63583874702454}}
+{"timestamp": "2025-12-06T02:34:48.094826Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:34:48.094826Z"}}
+{"timestamp": "2025-12-06T02:34:53.263929Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:35:00.078894Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:34:48.094826Z", "end_ts": "2025-12-06T02:35:00.078894Z", "duration_seconds": 11.984067916870117}}
+{"timestamp": "2025-12-06T02:35:04.758188Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:35:04.758188Z"}}
+{"timestamp": "2025-12-06T02:39:27.663367Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:39:31.018722Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-06T02:48:04.629052Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:35:04.758188Z", "end_ts": "2025-12-06T02:48:04.629052Z", "duration_seconds": 779.8708636760712}}
+{"timestamp": "2025-12-06T02:53:03.605497Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-06T02:53:03.605497Z"}}
+{"timestamp": "2025-12-06T03:42:24.182307Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-06T02:53:03.605497Z", "end_ts": "2025-12-06T03:42:24.182307Z", "duration_seconds": 2960.5768101215363}}
+{"timestamp": "2025-12-08T01:07:02.413027Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-08T01:07:02.413027Z"}}
+{"timestamp": "2025-12-08T01:23:09.696183Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-08T01:23:09.696183Z"}}
+{"timestamp": "2025-12-08T01:23:15.151486Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-08T01:07:02.413027Z", "end_ts": "2025-12-08T01:23:15.151486Z", "duration_seconds": 972.7384595870972}}
+{"timestamp": "2025-12-08T01:23:36.907565Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-08T01:23:09.696183Z", "end_ts": "2025-12-08T01:23:36.907565Z", "duration_seconds": 27.211381196975708}}
+{"timestamp": "2025-12-10T15:58:43.388043Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T15:58:43.388043Z"}}
+{"timestamp": "2025-12-10T15:58:45.655269Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T15:58:48.176201Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-10T15:58:43.388043Z", "end_ts": "2025-12-10T15:58:48.176201Z", "duration_seconds": 4.788157939910889}}
+{"timestamp": "2025-12-10T15:59:20.785835Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T15:59:20.785835Z"}}
+{"timestamp": "2025-12-10T15:59:21.718614Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:03:56.607514Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-10T15:59:20.785835Z", "end_ts": "2025-12-10T16:03:56.607514Z", "duration_seconds": 275.82167887687683}}
+{"timestamp": "2025-12-10T16:04:00.358708Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:04:00.358708Z"}}
+{"timestamp": "2025-12-10T16:04:01.540647Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:04:11.614382Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "1", "pedido": "pan ", "order_id": 1}}
+{"timestamp": "2025-12-10T16:07:53.959854Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:07:53.959854Z"}}
+{"timestamp": "2025-12-10T16:07:54.875873Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:07:57.914722Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Pizza Margarita"}}
+{"timestamp": "2025-12-10T16:08:05.504239Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Pizza Margarita"}}
+{"timestamp": "2025-12-10T16:08:09.236800Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "2", "pedido": "Pizza Margarita", "order_id": 1}}
+{"timestamp": "2025-12-10T16:16:31.367728Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:16:31.367728Z"}}
+{"timestamp": "2025-12-10T16:16:41.657750Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:20:09.623087Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:20:44.041002Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:20:44.041002Z"}}
+{"timestamp": "2025-12-10T16:20:46.249186Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:20:57.972334Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:21:00.498716Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:21:50.235214Z", "event": "Métrica 1: Registro Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:21:57.398456Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:02.760955Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:07.480631Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:07.960889Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:08.133921Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:08.328830Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:08.524527Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:13.388013Z", "event": "Métrica 1: Registro Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:14.058057Z", "event": "Métrica 1: Registro Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:14.228905Z", "event": "Métrica 1: Registro Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:14.436863Z", "event": "Métrica 1: Registro Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:26.061772Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:27.166832Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:27.597929Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:27.785969Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:29.324346Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:29.685226Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:34.697127Z", "event": "Métrica 1: Login Fallido", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:22:59.431738Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:24:40.491998Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:25:39.722403Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:25:39.722403Z"}}
+{"timestamp": "2025-12-10T16:25:44.506832Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:25:50.135156Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:25:54.743671Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:26:03.679074Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-10T16:25:39.722403Z", "end_ts": "2025-12-10T16:26:03.679074Z", "duration_seconds": 23.956670999526978}}
+{"timestamp": "2025-12-10T16:28:30.590480Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:28:30.590480Z"}}
+{"timestamp": "2025-12-10T16:28:41.940715Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:28:48.627440Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Pizza Margarita"}}
+{"timestamp": "2025-12-10T16:28:54.973544Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "2", "pedido": "Pizza Margarita", "order_id": 1}}
+{"timestamp": "2025-12-10T16:28:59.333219Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Ensalada César"}}
+{"timestamp": "2025-12-10T16:29:02.896162Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "1", "pedido": "Ensalada César", "order_id": 2}}
+{"timestamp": "2025-12-10T16:29:07.973578Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Hamburguesa"}}
+{"timestamp": "2025-12-10T16:29:09.946820Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "3", "pedido": "Hamburguesa", "order_id": 3}}
+{"timestamp": "2025-12-10T16:29:13.887137Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Ensalada César"}}
+{"timestamp": "2025-12-10T16:29:15.081137Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "4", "pedido": "Ensalada César", "order_id": 4}}
+{"timestamp": "2025-12-10T16:30:14.610133Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:30:16.062365Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-10T16:28:30.590480Z", "end_ts": "2025-12-10T16:30:16.062365Z", "duration_seconds": 105.4718849658966}}
+{"timestamp": "2025-12-10T16:33:20.455945Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:33:20.455945Z"}}
+{"timestamp": "2025-12-10T16:33:28.408553Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-10T16:33:20.455945Z", "end_ts": "2025-12-10T16:33:28.408553Z", "duration_seconds": 7.952608346939087}}
+{"timestamp": "2025-12-10T16:34:04.140332Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:34:04.140332Z"}}
+{"timestamp": "2025-12-10T16:34:06.562738Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:34:13.638560Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Hamburguesa"}}
+{"timestamp": "2025-12-10T16:34:20.070837Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "4", "pedido": "Hamburguesa", "order_id": 1}}
+{"timestamp": "2025-12-10T16:34:22.395438Z", "event": "Métrica 1: Selección Menú", "details": {"item": "Pizza Margarita"}}
+{"timestamp": "2025-12-10T16:34:25.613103Z", "event": "Métrica 1: Enviar Pedido", "details": {"mesa": "1", "pedido": "Pizza Margarita", "order_id": 2}}
+{"timestamp": "2025-12-10T16:40:10.550122Z", "event": "Métrica 1: Inicio Invitado"}
+{"timestamp": "2025-12-10T16:40:14.335733Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
+{"timestamp": "2025-12-10T16:42:58.462491Z", "event": "Métrica 1: Duración Sesión", "details": {"start_ts": "2025-12-10T16:34:04.140332Z", "end_ts": "2025-12-10T16:42:58.462491Z", "duration_seconds": 534.3221592903137}}
+{"timestamp": "2025-12-10T16:43:13.600713Z", "event": "Métrica 1: Inicio App", "details": {"ts": "2025-12-10T16:43:13.600713Z"}}
+{"timestamp": "2025-12-10T16:43:18.784474Z", "event": "Métrica 1: Login", "details": {"email": "gabogabo.necu@gmail.com"}}
