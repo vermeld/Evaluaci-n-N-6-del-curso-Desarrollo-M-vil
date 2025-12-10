@@ -1,6 +1,6 @@
 [README.md](https://github.com/user-attachments/files/24084161/README.md)
 # Plato Listo
-
+link del video: https://www.loom.com/share/8faca0d5e13b4fe383f92a2331cebc44
 Aplicación de ejemplo desarrollada con Kivy para la toma y recepción de pedidos en entornos gastronómicos pequeños.
 
 **Resumen:**
